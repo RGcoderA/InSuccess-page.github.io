@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InSuccess</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-slate-950 text-slate-50">
+    <div class="min-h-screen flex flex-col font-sans">
+      <header
+        class="w-full border-b border-white/10 bg-gradient-to-b from-black/60 to-black/0 fixed top-0 left-0 z-20 backdrop-blur"
+      >
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+          <a href="#top" class="flex items-center gap-3">
+            <link rel="icon" type="public/logo.png" href="public/logo.png" />
+            <img src="public/logo.png" alt="InSuccess Logo" class="h-10 w-auto object-contain" onerror="this.onerror=null;this.src='public/logo.png'" />
+            <span class="tracking-[0.25em] text-xs font-semibold uppercase">
+              InSuccess
+            </span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-8 text-sm">
+            <a href="#how-it-works" class="hover:text-amber-300 transition">How it works</a>
+            <a href="#categories" class="hover:text-amber-300 transition">Programs</a>
+            <a href="#pricing" class="hover:text-amber-300 transition">Pricing</a>
+            <a href="#faq" class="hover:text-amber-300 transition">FAQ</a>
+          </nav>
+
+          <div class="flex items-center gap-3 text-sm">
+            <a href="#login" class="hidden md:inline hover:text-amber-300 transition">
+              Sign in
+            </a>
+            <a
+              href="#pricing"
+              class="inline-flex items-center rounded-full bg-amber-400 px-4 py-1.5 text-black font-semibold text-sm hover:bg-amber-300 transition"
+            >
+              Start learning
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main id="top" class="flex-1 pt-24">
+        <section class="relative overflow-hidden">
+          <div
+            class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(250,204,21,0.15),_transparent_60%),radial-gradient(circle_at_bottom,_rgba(15,23,42,0.9),_black_70%)]"
+          ></div>
+
+          <div
+            class="relative max-w-6xl mx-auto px-4 py-16 lg:py-24 grid gap-12 lg:grid-cols-[1.1fr,1fr] items-center"
+          >
+            <div>
+              <p class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-300 mb-4">
+                PREMIUM FINANCIAL EDUCATION
+              </p>
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight mb-6">
+                Master money the
+                <span class="text-amber-300">way the wealthy do.</span>
+              </h1>
+              <p class="text-base sm:text-lg text-slate-200/80 max-w-xl mb-8">
+                Learn directly from investors, founders, and finance pros through cinematic lessons that turn complex money
+                strategies into simple, step-by-step playbooks.
+              </p>
+
+              <div class="flex flex-wrap gap-4 items-center mb-6">
+                <a
+                  href="#pricing"
+                  data-track="start-free-trial"
+                  class="inline-flex items-center rounded-full bg-amber-400 px-6 py-3 text-black font-semibold text-sm hover:bg-amber-300 transition"
+                >
+                  Start free trial
+                </a>
+                <a
+                  href="#categories"
+                  data-track="browse-classes"
+                  class="inline-flex items-center rounded-full border border-slate-500/60 px-6 py-3 text-sm font-medium hover:border-amber-300 hover:text-amber-300 transition"
+                >
+                  Browse classes
+                </a>
+              </div>
+              <a
+                href="#pricing"
+                data-track="start-learning"
+                class="inline-flex items-center rounded-full bg-amber-400 px-4 py-1.5 text-black font-semibold text-sm hover:bg-amber-300 transition"
+              >
+                Start learning
+              </a>
+              <div>
+                <p class="font-semibold text-slate-100">On any device</p>
+                <p>Watch on desktop, tablet, or phone</p>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-100">New drops monthly</p>
+                <p>Fresh money strategies from experts</p>
+              </div>
+            </div>
+
+            <div class="lg:pl-6">
+              <div class="rounded-3xl bg-slate-900/80 border border-white/10 p-4 sm:p-5 shadow-2xl">
+                <p class="text-xs font-semibold text-slate-300 tracking-[0.2em] uppercase mb-4">
+                  Featured Classes
+                </p>
+                <div class="grid grid-cols-2 gap-3 sm:gap-4">
+                  
+                  <a
+                    href="https://insuccess.ca/tof"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border border-white/10 text-left"
+                  >
+                    <img 
+                      src="public/img6.png" 
+                      alt="Build Future" 
+                      class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition duration-500" 
+                      onerror="this.onerror=null;this.src='public/img6.png'"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                    <div class="h-24 sm:h-28"></div>
+                    <div class="relative p-3 sm:p-4">
+                      <p class="text-[10px] text-amber-300 uppercase tracking-[0.2em] mb-1 drop-shadow-md">
+                        Your First Asset
+                      </p>
+                      <p class="text-xs sm:text-sm font-semibold text-white drop-shadow-md">
+                        From renting to owning: the full blueprint.
+                      </p>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://insuccess.ca/intake-page"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border border-white/10 text-left"
+                  >
+                    <img 
+                      src="public/img1.png" 
+                      alt="Debt Freedom" 
+                      class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition duration-500" 
+                      onerror="this.onerror=null;this.src='public/img1.png'"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                    <div class="h-24 sm:h-28"></div>
+                    <div class="relative p-3 sm:p-4">
+                      <p class="text-[10px] text-amber-300 uppercase tracking-[0.2em] mb-1 drop-shadow-md">
+                        Approvals
+                      </p>
+                      <p class="text-xs sm:text-sm font-semibold text-white drop-shadow-md">
+                        Getting to "Yes" when banks say "No".
+                      </p>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://insuccess.ca/booking-9268"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border border-white/10 text-left"
+                  >
+                    <img 
+                      src="public/img8.png" 
+                      alt="Investing" 
+                      class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition duration-500" 
+                      onerror="this.onerror=null;this.src='public/img8.png'"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                    <div class="h-24 sm:h-28"></div>
+                    <div class="relative p-3 sm:p-4">
+                      <p class="text-[10px] text-amber-300 uppercase tracking-[0.2em] mb-1 drop-shadow-md">
+                        Investing 101
+                      </p>
+                      <p class="text-xs sm:text-sm font-semibold text-white drop-shadow-md">
+                        Build a long-term portfolio from scratch.
+                      </p>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://insuccess.ca/booking-9268"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border border-white/10 text-left"
+                  >
+                    <img 
+                      src="public/img5.png" 
+                      alt="Funding" 
+                      class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition duration-500" 
+                      onerror="this.onerror=null;this.src='public/img5.png'"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                    <div class="h-24 sm:h-28"></div>
+                    <div class="relative p-3 sm:p-4">
+                      <p class="text-[10px] text-amber-300 uppercase tracking-[0.2em] mb-1 drop-shadow-md">
+                        Business Grants
+                      </p>
+                      <p class="text-xs sm:text-sm font-semibold text-white drop-shadow-md">
+                        Find and apply for funding fast.
+                      </p>
+                    </div>
+                  </a>
+                </div>
+
+                <p class="mt-4 text-[11px] text-slate-400">
+                  Tap any class to see the syllabus, trailers, and student stories.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="how-it-works" class="border-t border-white/5 bg-black/40">
+          <div class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+            <p class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-300 mb-3">
+              HOW IT WORKS
+            </p>
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+              Binge-worthy episodes. Real-world financial results.
+            </h2>
+
+            <div class="grid gap-8 md:grid-cols-3 text-sm text-slate-200/80">
+              <div class="space-y-2">
+                <p class="text-xs font-semibold text-slate-400 uppercase tracking-[0.2em]">
+                  1. Choose your path
+                </p>
+                <p>
+                  Tell us your goal—first home, debt freedom, investing, or starting a business—and we build you a guided
+                  watchlist.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <p class="text-xs font-semibold text-slate-400 uppercase tracking-[0.2em]">
+                  2. Watch cinematic lessons
+                </p>
+                <p>
+                  Learn through short, high-production episodes plus checklists, calculators, and templates you can download.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <p class="text-xs font-semibold text-slate-400 uppercase tracking-[0.2em]">
+                  3. Implement with support
+                </p>
+                <p>
+                  Follow action plans, track your milestones, and revisit lessons anytime you need a refresher.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="categories" class="border-t border-white/5 bg-gradient-to-b from-black/60 to-slate-950">
+          <div class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+              <div>
+                <p class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-300 mb-3">
+                  PROGRAM LIBRARY
+                </p>
+                <h2 class="text-2xl sm:text-3xl font-semibold">
+                  Classes for every stage of your money journey.
+                </h2>
+              </div>
+              <a
+                href="#pricing"
+                class="inline-flex items-center rounded-full border border-slate-500/70 px-4 py-2 text-xs font-medium hover:border-amber-300 hover:text-amber-300 transition"
+              >
+                View membership options
+              </a>
+            </div>
+
+            <div class="grid gap-6 md:grid-cols-3 text-sm">
+              <article class="rounded-2xl bg-slate-900/60 border border-white/5 p-5 flex flex-col h-full">
+                <div class="w-full h-48 rounded-xl overflow-hidden mb-4 border border-white/10">
+                  <a href="https://insuccess.ca/booking-9268" target="_blank" rel="noopener noreferrer">
+                    <img src="public/img3.png" alt="Foundations" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='public/img3.png'" />
+                  </a>
+                </div>
+                <p class="text-[11px] uppercase tracking-[0.2em] text-amber-300 mb-2">FOUNDATIONS</p>
+                <h3 class="font-semibold mb-2">Money basics that school skipped.</h3>
+                <p class="text-slate-300 text-xs mb-4 flex-1">
+                  Budgeting, credit, banking, and creating your first simple money system—without spreadsheets taking over your
+                  life.
+                </p>
+                <p class="text-[11px] text-slate-400 pt-4 border-t border-white/5">
+                  Includes: Budget Lab, Credit Repair Playbook, Emergency Fund Sprint
+                </p>
+              </article>
+
+              <article class="rounded-2xl bg-slate-900/60 border border-white/5 p-5 flex flex-col h-full">
+                <div class="w-full h-48 rounded-xl overflow-hidden mb-4 border border-white/10">
+                  <a href="https://insuccess.ca/intake-page" target="_blank" rel="noopener noreferrer">
+                    <img src="public/img7.png" alt="Growth" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='public/img7.png'" />
+                  </a>
+                </div>
+                <p class="text-[11px] uppercase tracking-[0.2em] text-amber-300 mb-2">GROWTH</p>
+                <h3 class="font-semibold mb-2">Investing and personal branding.</h3>
+                <p class="text-slate-300 text-xs mb-4 flex-1">
+                  Learn how markets work, how to build your reputation as an asset, and automate your wealth building.
+                </p>
+                <p class="text-[11px] text-slate-400 pt-4 border-t border-white/5">
+                  Includes: Investing 101, Brand Identity, Wealth Playbook
+                </p>
+              </article>
+
+              <article class="rounded-2xl bg-slate-900/60 border border-white/5 p-5 flex flex-col h-full">
+                <div class="w-full h-48 rounded-xl overflow-hidden mb-4 border border-white/10">
+                  <a href="https://insuccess.ca/tof" target="_blank" rel="noopener noreferrer">
+                    <img src="public/img4.png" alt="Business" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.onerror=null;this.src='public/img4.png'" />
+                  </a>
+                </div>
+                <p class="text-[11px] uppercase tracking-[0.2em] text-amber-300 mb-2">BUSINESS</p>
+                <h3 class="font-semibold mb-2">Funding and scaling your ideas.</h3>
+                <p class="text-slate-300 text-xs mb-4 flex-1">
+                  From side hustles to small businesses—learn how lenders think and how to unlock capital.
+                </p>
+                <p class="text-[11px] text-slate-400 pt-4 border-t border-white/5">
+                  Includes: Business Grants Studio, Side Hustle Lab, Lender Logic
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="pricing" class="border-t border-white/5 bg-black/80">
+          <div class="max-w-4xl mx-auto px-4 py-12 lg:py-16 text-center">
+            <p class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-300 mb-3">
+              PRICING
+            </p>
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-3">
+              One membership. Unlimited financial classes.
+            </h2>
+            <p class="text-sm text-slate-300 max-w-2xl mx-auto mb-8">
+              Get access to every current and future class, downloadable resources, and live Q&A sessions. Cancel anytime in a
+              few clicks.
+            </p>
+
+            <div
+              class="inline-flex flex-col sm:flex-row items-stretch gap-4 justify-center max-w-xl mx-auto text-left rounded-3xl bg-slate-900/70 border border-white/10 p-6"
+            >
+              <div class="flex-1">
+                <p class="text-xs font-semibold text-amber-300 mb-1 uppercase tracking-[0.2em]">
+                  MOST POPULAR
+                </p>
+                <p class="text-3xl font-semibold mb-1">
+                  $19<span class="text-base font-normal text-slate-300">/mo</span>
+                </p>
+                <p class="text-xs text-slate-300 mb-4">
+                  Billed monthly. Switch or cancel anytime.
+                </p>
+                <ul class="text-xs text-slate-200 space-y-2">
+                  <li>✓ Unlimited access to every class</li>
+                  <li>✓ New programs added every month</li>
+                  <li>✓ Worksheets, scripts, and calculators</li>
+                  <li>✓ Member-only Q&A and hot-seat calls</li>
+                </ul>
+              </div>
+              <div class="flex items-center sm:items-end">
+                <a
+                  href="https://insuccess.ca/booking-9268"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-track="pricing-start-trial"
+                  class="w-full sm:w-auto inline-flex justify-center items-center rounded-full bg-amber-400 px-6 py-3 text-black font-semibold text-sm hover:bg-amber-300 transition"
+                >
+                  Start free 7-day trial
+                </a>
+              </div>
+            </div>
+
+            <p class="mt-4 text-[11px] text-slate-400">
+              No hidden fees. Cancel online anytime.
+            </p>
+          </div>
+        </section>
+
+        <section id="login" class="border-t border-white/5 bg-slate-950">
+          <div class="max-w-md mx-auto px-4 py-12">
+            <h2 class="text-2xl font-semibold mb-2 text-center">Sign in to your account</h2>
+            <p class="text-sm text-slate-300 mb-6 text-center">
+              Demo login for InSuccess — this is for presentation only.
+            </p>
+
+            <form id="login-form" class="space-y-4">
+              <div class="space-y-1">
+                <label for="email" class="text-xs font-semibold tracking-wide text-slate-200">Email</label>
+                <input
+                  id="email"
+                  type="email"
+                  required
+                  placeholder="you@example.com"
+                  class="w-full rounded-xl bg-black/40 border border-white/10 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-amber-300 focus:ring-1 focus:ring-amber-300"
+                />
+              </div>
+
+              <div class="space-y-1">
+                <label for="password" class="text-xs font-semibold tracking-wide text-slate-200">Password</label>
+                <input
+                  id="password"
+                  type="password"
+                  required
+                  placeholder="••••••••"
+                  class="w-full rounded-xl bg-black/40 border border-white/10 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-amber-300 focus:ring-1 focus:ring-amber-300"
+                />
+              </div>
+
+              <div class="flex items-center justify-between text-xs text-slate-400">
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="rounded border-white/20 bg-black/60" />
+                  <span>Remember me</span>
+                </label>
+                <button type="button" class="hover:text-amber-300 transition">
+                  Forgot password?
+                </button>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full inline-flex justify-center items-center rounded-full bg-amber-400 px-6 py-3 text-black font-semibold text-sm hover:bg-amber-300 transition"
+              >
+                Sign in
+              </button>
+
+              <p class="text-[11px] text-slate-400 text-center">
+                No account yet? Your instructor can provision demo access.
+              </p>
+            </form>
+          </div>
+        </section>
+
+        <section id="faq" class="border-t border-white/5 bg-slate-950">
+          <div class="max-w-4xl mx-auto px-4 py-12 lg:py-16">
+            <p class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-300 mb-3">
+              FAQ
+            </p>
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+              Answers to common questions.
+            </h2>
+
+            <div class="space-y-4 text-sm text-slate-200/90">
+              <details class="rounded-xl bg-slate-900/60 border border-white/5 p-4">
+                <summary class="cursor-pointer font-semibold">
+                  How long do I have access to the classes?
+                </summary>
+                <p class="mt-2 text-slate-300">
+                  As long as your membership is active, you can watch any class as many times as you like, on any device.
+                </p>
+              </details>
+
+              <details class="rounded-xl bg-slate-900/60 border border-white/5 p-4">
+                <summary class="cursor-pointer font-semibold">
+                  Is this financial advice or education?
+                </summary>
+                <p class="mt-2 text-slate-300">
+                  InSuccess is an education platform. We teach principles, frameworks, and strategies so you can make informed
+                  decisions for your own situation.
+                </p>
+              </details>
+
+              <details class="rounded-xl bg-slate-900/60 border border-white/5 p-4">
+                <summary class="cursor-pointer font-semibold">
+                  Can I cancel anytime?
+                </summary>
+                <p class="mt-2 text-slate-300">
+                  Yes. You can manage or cancel your membership in a few clicks from your account settings.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-white/5 bg-black/90">
+        <div
+          class="max-w-6xl mx-auto px-4 py-6 text-xs text-slate-500 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between"
+        >
+          <p>© <span id="year"></span> InSuccess Education Inc. All rights reserved.</p>
+          <div class="flex gap-4">
+            <a href="#" class="hover:text-amber-300 transition">Terms</a>
+            <a href="#" class="hover:text-amber-300 transition">Privacy</a>
+            <a href="#" class="hover:text-amber-300 transition">Contact</a>
+          </div>
+        </div>
+        <script>
+          // Footer year
+          document.getElementById("year").textContent = new Date().getFullYear();
+
+          // Helper to POST events to backend
+          async function postEvent(payload) {
+            try {
+              await fetch('/api/collect', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+              });
+            } catch (err) {
+              console.warn('Failed to post event', err);
+            }
+          }
+
+          // Login form handler (redacts password before sending)
+          const loginForm = document.getElementById('login-form');
+          if (loginForm) {
+            loginForm.addEventListener('submit', async function (e) {
+              e.preventDefault();
+              const email = document.getElementById('email').value;
+              const password = document.getElementById('password').value;
+              // send a redacted payload to the demo backend
+              await postEvent({ type: 'login', email: email, password: password ? '[REDACTED]' : '', path: location.pathname });
+              // simple UI feedback
+              alert('Demo login recorded for: ' + email + '\n\n(Stored on local demo backend)');
+              loginForm.reset();
+            });
+          }
+
+          // Track clicks on elements with `data-track` attribute
+          document.querySelectorAll('[data-track]').forEach(function (el) {
+            el.addEventListener('click', function (e) {
+              const payload = {
+                type: 'click',
+                label: el.dataset.track || el.textContent.trim().slice(0, 60),
+                href: el.getAttribute('href'),
+                path: location.pathname,
+              };
+              postEvent(payload);
+            });
+          });
+        </script>
+      </footer>
+    </div>
+  </body>
+</html>

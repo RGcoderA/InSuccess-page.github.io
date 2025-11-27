@@ -1,0 +1,15 @@
+{
+  "name": "simple-site-backend",
+  "version": "1.0.0",
+  "description": "Minimal Express backend for collecting form/button events (development only)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "nodemailer": "^7.0.11"
+  }
+}
